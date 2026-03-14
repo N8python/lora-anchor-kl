@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+
+# Local models and checkpoints
+Qwen2.5-0.5B-Instruct/
+Qwen3-4B-Instruct-2507/
+adapters-*/
+gfreeze-*/
+
+# Local datasets and raw training data
+train/
+full-conscious/
+test_messages.jsonl
+tulu3-sft-anchor-set-*/
+
+# Logs and scratch files
+run_logs/
+tmp_terminal_mlx_test.command
+tmp_terminal_mlx_test.sh
+
+# Superseded local presentation artifacts
+kl_anchor_x_infographic.png
+kl_anchor_x_slide1.png
+kl_anchor_x_slide2.png
+make_kl_anchor_carousel.py
+make_kl_anchor_infographic.py
+tradeoff_10k.png
+tradeoff_10k_frontier.png
